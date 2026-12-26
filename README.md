@@ -2,12 +2,12 @@
 
 # Speclara MCP server for openDCIM
 
-Can a 30U chassis fit in a rack with 36U free? It depends on where that space is. In our sample rack, the largest opening is 29U. Speclara lets data center teams ask an AI agent to check rack space, trace network connections and locate equipment before planning a change.
+Before you commit to a data center expansion, find out what can stay in place, what may need to move and which connections your team must verify. Speclara lets an AI agent bring together project assignments, equipment locations, rack capacity, network ports and power records from openDCIM for a single change review.
 
 [Talk to ITYES](https://speclara.com/integrations/opendcim-mcp-server#license) about adapting the workflow to your inventory, access rules and approval process.
 
 **Read-Only Sandbox · 2026.12.27-rc1 · openDCIM 26.02**  
-Run 52 MCP tools and 25 optional Agent Skills against synthetic data in a local Docker lab. Explore equipment, network ports, project assignments and available rack space. No live facility or production credentials are needed.
+Run 52 MCP tools and 25 optional Agent Skills against synthetic data in a local Docker lab. No live facility or production credentials are needed.
 
 [Signed RC1 packages](https://github.com/ITYES-eu/speclara-opendcim-mcp/releases/tag/v2026.12.27-rc1) · [Setup and verification](INSTALL.md) · [Known limitations](KNOWN-LIMITATIONS.md) · [Commercial enquiries](https://speclara.com/integrations/opendcim-mcp-server#license)
 
@@ -18,7 +18,13 @@ Run 52 MCP tools and 25 optional Agent Skills against synthetic data in a local 
 3. [Prepare the local lab](release/2026.12.27-rc1/README.md#first-run) for either format. Importing the MCPB alone does not start Docker.
 4. [Connect one client](release/2026.12.27-rc1/INSTALL-ITYES.md) over stdio. The guide covers Claude Code, Codex CLI, Hermes and optional Skills.
 
-## What to try
+## Prepare a change review
+
+> We plan to expand project 1. List its devices and cabinets, flag duplicate inventory records and check the largest continuous opening in rack 1. For device 1, summarise the recorded network and power connections. Separate confirmed facts from missing data and list what the site team needs to verify before placing an order.
+
+The sample rack has 36U free across two openings. The largest is 29U, so the planned 30U chassis needs another location or a revised layout. Recorded power and port data still need on-site confirmation.
+
+## Individual checks
 
 - Which network ports are listed for device 1?
 - What is the name of zone 1?
