@@ -1,0 +1,53 @@
+MCP tool,GET path,Example arguments,Project Skill
+get_cabinet,/cabinet,{},opendcim-read-cabinet
+get_cabinet_byproject_projectid,/cabinet/byproject/{projectid},"{""projectid"": 1}",opendcim-read-cabinet
+get_cabrow,/cabrow,{},opendcim-read-cabrow
+get_cabrow_cabrowid_devices,/cabrow/{cabrowid}/devices,"{""cabrowid"": 1}",opendcim-read-cabrow
+get_rack_capacity,/capacity,"{""CabinetID"": 1}",opendcim-read-capacity
+get_colorcode,/colorcode,{},opendcim-read-colorcode
+get_colorcode_colorid,/colorcode/{colorid},"{""colorid"": 1}",opendcim-read-colorcode
+get_colorcode_colorid_timesused,/colorcode/{colorid}/timesused,"{""colorid"": 1}",opendcim-read-colorcode
+list_datacenters,/datacenter,{},opendcim-read-datacenter
+get_datacenter_by_id,/datacenter/{datacenter_id},"{""datacenter_id"": 1}",opendcim-read-datacenter
+get_department,/department,{},opendcim-read-department
+list_devices,/device,{},opendcim-read-device
+get_device_bydatacenter_datacenterid,/device/bydatacenter/{datacenterid},"{""datacenterid"": 1}",opendcim-read-device
+get_device_byproject_projectid,/device/byproject/{projectid},"{""projectid"": 1}",opendcim-read-device
+get_device,/deviceport/{deviceid},"{""deviceid"": 1}",opendcim-read-deviceport
+get_device_patch_candidates,/deviceport/{deviceid}/patchcandidates,"{""deviceid"": 1}",opendcim-read-deviceport
+get_devicestatus,/devicestatus,{},opendcim-read-devicestatus
+get_devicetemplate,/devicetemplate,{},opendcim-read-devicetemplate
+get_devicetemplate_templateid,/devicetemplate/{templateid},"{""templateid"": 1}",opendcim-read-devicetemplate
+get_devicetemplate_templateid_dataport,/devicetemplate/{templateid}/dataport,"{""templateid"": 1}",opendcim-read-devicetemplate
+get_devicetemplate_templateid_dataport_portnumber,/devicetemplate/{templateid}/dataport/{portnumber},"{""templateid"": 1, ""portnumber"": 1}",opendcim-read-devicetemplate
+get_devicetemplate_templateid_powerport,/devicetemplate/{templateid}/powerport,"{""templateid"": 1}",opendcim-read-devicetemplate
+get_devicetemplate_templateid_slot,/devicetemplate/{templateid}/slot,"{""templateid"": 1}",opendcim-read-devicetemplate
+get_disposition,/disposition,{},opendcim-read-disposition
+get_disposition_dispositionid,/disposition/{dispositionid},"{""dispositionid"": 1}",opendcim-read-disposition
+get_manufacturer,/manufacturer,{},opendcim-read-manufacturer
+get_mediaconnectors,/mediaconnectors,{},opendcim-read-mediaconnector
+get_mediaconnectors_by_id_count,/mediaconnectors/{mediaconnectors_id}/count,"{""mediaconnectors_id"": 1}",opendcim-read-mediaconnector
+get_mediadatarates,/mediadatarates,{},opendcim-read-mediadatarate
+get_mediadatarates_by_id_count,/mediadatarates/{mediadatarates_id}/count,"{""mediadatarates_id"": 1}",opendcim-read-mediadatarate
+get_mediaprotocols,/mediaprotocols,{},opendcim-read-mediaprotocol
+get_mediaprotocols_by_id_count,/mediaprotocols/{mediaprotocols_id}/count,"{""mediaprotocols_id"": 1}",opendcim-read-mediaprotocol
+get_pdustats,/pdustats,{},opendcim-read-pdustat
+get_pdustats_pduid,/pdustats/{pduid},"{""pduid"": 1}",opendcim-read-pdustat
+get_powerconnectortypes,/powerconnectortypes,{},opendcim-read-powerconnectortype
+get_powerconnectortypes_by_id_count,/powerconnectortypes/{powerconnectortypes_id}/count,"{""powerconnectortypes_id"": 1}",opendcim-read-powerconnectortype
+get_powerpanel,/powerpanel,{},opendcim-read-powerpanel
+get_powerpanel_panelid,/powerpanel/{panelid},"{""panelid"": 1}",opendcim-read-powerpanel
+get_powerphases,/powerphases,{},opendcim-read-powerphase
+get_powerphases_by_id_count,/powerphases/{powerphases_id}/count,"{""powerphases_id"": 1}",opendcim-read-powerphase
+get_powerport_deviceid,/powerport/{deviceid},"{""deviceid"": 1}",opendcim-read-powerport
+get_powervoltages,/powervoltages,{},opendcim-read-powervoltage
+get_powervoltages_by_id_count,/powervoltages/{powervoltages_id}/count,"{""powervoltages_id"": 1}",opendcim-read-powervoltage
+get_project,/project,{},opendcim-read-project
+get_project_bycabinet_cabinetid,/project/bycabinet/{cabinetid},"{""cabinetid"": 1}",opendcim-read-project
+get_project_bydevice_deviceid,/project/bydevice/{deviceid},"{""deviceid"": 1}",opendcim-read-project
+get_sensor_readings,/sensorreadings,{},opendcim-read-sensorreading
+get_sensorreadings_sensorid,/sensorreadings/{sensorid},"{""sensorid"": 1}",opendcim-read-sensorreading
+get_vm_inventory,/vminventory,{},opendcim-read-vminventory
+get_vminventory_vmindex,/vminventory/{vmindex},"{""vmindex"": 1}",opendcim-read-vminventory
+get_zone,/zone,{},opendcim-read-zone
+get_zone_zoneid,/zone/{zoneid},"{""zoneid"": 1}",opendcim-read-zone
