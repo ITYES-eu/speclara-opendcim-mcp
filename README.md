@@ -2,7 +2,9 @@
 
 # Speclara MCP server for openDCIM
 
-Can a 30U chassis fit in a rack with 36U free? In this sample rack, the largest continuous opening is only 29U. Ask an AI agent to check the inventory and compare its answer with the lab calculation.
+Can a 30U chassis fit in a rack with 36U free? It depends on where that space is. In our sample rack, the largest opening is 29U. Speclara lets data center teams ask an AI agent to check rack space, trace network connections and locate equipment before planning a change.
+
+[Talk to ITYES](https://speclara.com/integrations/opendcim-mcp-server#license) about adapting the workflow to your inventory, access rules and approval process.
 
 **Read-Only Sandbox · 2026.12.27-rc1 · openDCIM 26.02**  
 Run 52 MCP tools and 25 optional Agent Skills against synthetic data in a local Docker lab. Explore equipment, network ports, project assignments and available rack space. No live facility or production credentials are needed.
